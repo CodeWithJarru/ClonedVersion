@@ -1,0 +1,33 @@
+.faq {
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+}
+
+.faq .h2 {
+    font-size: 40px;
+}
+
+.q {
+    text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.fq {
+    background-color: white;
+    padding: 10px 20px;
+    color: black;
+}
