@@ -13,8 +13,8 @@ const RFAFE = () => {
         <input className={styles.input} type="text" name="email" id="email" placeholder='Email' />
       </div>
       <div className={styles.fs}>
-        <input className={styles.input} type="text" name="time" id="time" placeholder='--:-- --' />
-        <input className={styles.input} type="text" name="month" id="month" placeholder='mm/dd/yyyy' />
+        <input className={styles.input} type="time" name="time" id="time" />
+        <input className={styles.input} type="date" name="month" id="month" />
         <button className={styles.btn}>Send Request</button>
       </div>
         </form>
