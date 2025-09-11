@@ -31,20 +31,14 @@ nav {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
-  background-color: black;
-  color: white;
+  background-color: black; /* Blue */
+  color: #F3F4F6; /* White */
   padding: 20px;
   gap: 20px;
   flex-wrap: wrap;
   align-items: center;
 }
 
-.links {
-  display: flex;
-  /* flex-wrap: wrap; */
-  gap: 13px;
-  list-style-type: none;
-}
 
 .active {
   color: #b35b35;
@@ -52,19 +46,26 @@ nav {
   transition: all 400ms ease;
 }
 
+.links {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
 .btn {
   padding: 15px 12px;
-  background-color: #b35b35;
+  background-color: #b35b35; /* Gray */
   outline: none;
-  border: 1px solid white;
-  color: white;
+  border: 1px solid #F3F4F6; /* White */
+  color: #F3F4F6; /* White */
   cursor: pointer;
   font-size: 16px;
 }
 
 .footer {
-  background-color: #222;
-  color: #fff;
+  background-color: #222; /* Dark Gray */
+  color: #F3F4F6; /* White */
   padding: 40px 20px 20px;
   font-family: Arial, sans-serif;
 }

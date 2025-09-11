@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Clone",
-  description: "Cloned App",
+  title: "HomeGuard",
+  description: "HomeGuard App",
 };
 
 export default function RootLayout({ children }) {

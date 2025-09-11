@@ -18,7 +18,7 @@ const Solutions = () => {
 
       <div className={styles.right}>
         <div className={styles.card}>
-          <div className={styles.icon}>🏢</div>
+          <div className={styles.icon}></div>
           <h3>Commercial Roofing</h3>
           <p>
             Aliquam condimentum sem arcu, id varius odio fermentum sed. Quisque
@@ -27,7 +27,7 @@ const Solutions = () => {
         </div>
 
         <div className={styles.card}>
-          <div className={styles.icon}>🏠</div>
+          <div className={styles.icon}></div>
           <h3>Residential Roofing</h3>
           <p>
             Vivamus maximus porttitor dolor, et tempus tellus blandit vel.
@@ -36,7 +36,7 @@ const Solutions = () => {
         </div>
 
         <div className={styles.card}>
-          <div className={styles.icon}>🏭</div>
+          <div className={styles.icon}></div>
           <h3>Industrial Roofing</h3>
           <p>
             Aenean eget bibendum nibh, non convallis justo. Ut tempor quis augue
@@ -45,7 +45,7 @@ const Solutions = () => {
         </div>
 
         <div className={styles.card}>
-          <div className={styles.icon}>🏘️</div>
+          <div className={styles.icon}></div>
           <h3>Multipurpose Roofing</h3>
           <p>
             Vestibulum gravida risus quis purus vulputate molestie. Vivamus

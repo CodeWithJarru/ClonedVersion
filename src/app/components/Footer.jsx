@@ -7,8 +7,8 @@ export default function ChooseUs() {
         {/* Logo and About */}
         <div className="column">
           <div className="logo">
-            <span className="logoIcon">🏠</span>
-            <span className="logoText">Diatap</span>
+            <span className="logoIcon"></span>
+            <span className="logoText">HomeGuard</span>
             <span className="tagline">Roofing Services</span>
           </div>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>

@@ -11,6 +11,7 @@
 
 .faq .h2 {
     font-size: 40px;
+    color: #b35b35;
 }
 
 .q {
@@ -27,7 +28,7 @@
     gap: 4px;
 }
 .fq {
-    background-color: white;
+    background-color: #F3F4F6;
     padding: 10px 20px;
-    color: black;
+    color: #6B7280;
 }

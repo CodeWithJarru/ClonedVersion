@@ -18,7 +18,7 @@ function Navbar() {
   return (
     <nav>
       <div className="brand">
-        DiaTap
+        HomeGuard
       </div>
 
       <ul className='links'>
